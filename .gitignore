@@ -1,0 +1,53 @@
+# =========================
+# Python Cache Files
+# =========================
+__pycache__/
+*.py[cod]
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# SQLite Database
+# =========================
+*.sqlite3
+
+# Flask instance folder
+instance/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+
+# =========================
+# VS Code Settings
+# =========================
+.vscode/
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Pytest / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Migrations Cache
+# =========================
+migrations/__pycache__/
+
+# =========================
+# Misc
+# =========================
+*.log

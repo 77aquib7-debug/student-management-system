@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <titlle>Add Student</titlle>
+    </head>
+
+    <body>
+        <h1>Add Student</h1>
+
+        <form action="/student/create" method="POST" id="create-form">
+
+            <div>
+                <label>Roll Number:</label>
+                <input type="text" name="roll" required>
+            </div>
+            <br>
+
+            <div>
+                <label>First Name:</label>
+                <input type="text" name="f_name" required>
+            </div>
+            <br>
+
+            <div>
+                <label>Last Name:</label>
+                <input type="text" name="l_name" >
+            </div>
+
+            <div>
+                <label>Select Courses:</label>
+                <br><br>
+                {% for course in courses%}
+                    <input type="checkbox" name="courses" value="{{course.course_id}}">
+                    <label>{{course.course_name}}</label>
+                    <br>
+                {%endfor%}    
+            </div>
+
+            <input type="submit" value="Submit">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </form>
+    </body>
+</html>
